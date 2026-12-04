@@ -485,6 +485,7 @@ Terminology:
 * :white_check_mark: ~[kommand](https://www.autohotkey.com/board/topic/42706-kommand-a-cross-application-vim-like-hot-key-solution/)~ - A cross-application Vim-like hot key solution.
 * :white_check_mark: [win-vind](https://github.com/pit-ray/win-vind) - Control the Windows GUI in the same way as Vim.
 * :white_check_mark: [warpd](https://github.com/rvaiya/warpd) - A modal keyboard-driven interface for mouse manipulation, Linux (X11/Wayland)
+* :white_check_mark: [Clickless](https://github.com/smresponsibilities/clickless) - Control the desktop pointer using Vim-style H/J/K/L movement and nested keyboard target grids (Windows; experimental Linux and macOS backends).
 * :white_check_mark: [keystrokes](https://github.com/Darukutsu/keystrokes) - Record your keystrokes and replay them just like in Vim macro, Linux (X11/Wayland)
 * :white_check_mark: [AltTab](https://alt-tab-macos.netlify.app/) - A utility that brings Windows-style Alt-Tab functionality to macOS with Vim key support.  To enable Vim keys, go to:  `Preferences` → `Controls` → `Additional controls` → **Select windows using Vim keys**.
 * :white_check_mark: [Hints](https://github.com/AlfredoSequeida/hints) - Navigate GUI applications in Linux without your mouse by displaying "hints" you can type on your keyboard to interact with GUI elements (X11/Wayland)
