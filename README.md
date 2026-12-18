@@ -491,6 +491,7 @@ Terminology:
 * :white_check_mark: [Hints](https://github.com/AlfredoSequeida/hints) - Navigate GUI applications in Linux without your mouse by displaying "hints" you can type on your keyboard to interact with GUI elements (X11/Wayland)
 * :white_check_mark: [VimAction](https://github.com/pilyang/vim-action) - Intercepts keystrokes system-wide and turns them into Vim modes, motions and operators in any macOS text field. Open source.
 * :white_check_mark: [Keyway](https://keyway.rajgupta.site/) - Label every button, link and row in the front macOS window and click by typing the label, with Vim keys for scrolling (`j`/`k`, `gg`/`G`). Paid.
+* :white_check_mark: [uvim](https://www.uvim.app/) - System-wide Vim mode for macOS text fields across native apps, browsers, and Electron apps, with motions, operators, registers, search, and `.` repeat. Free and open source ([GitHub](https://github.com/celve/uvim)).
 
 ## System Tools
 
