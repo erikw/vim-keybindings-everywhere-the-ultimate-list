@@ -98,6 +98,7 @@ Terminology:
 * :white_check_mark: [aerc](https://aerc-mail.org/) - Terminal email client with Vim keybindings.
 * :white_check_mark: [meli](https://meli.delivery/) - A TUI email client with Vim-like keybindings.
 * :white_check_mark: [Spool](https://github.com/wes/spool) - A native macOS email client with Vim-flavored keys: `j`/`k` to move, `gg`/`G` for newest and oldest, `/` to search.
+* :white_check_mark: [Postal](https://github.com/kryptamine/postal) - A TUI email client with Vim-style keys (`j`/`k`, `g`/`G`, `/` to search) that opens drafts in `$EDITOR`, with an optional Neovim plugin for writing them.
 * Microsoft Outlook
   * :heavy_plus_sign: ~[cubiclevim](https://sourceforge.net/projects/cubiclevim/)~ - Edit Microsoft Outlook messages in Vim-style.
 
